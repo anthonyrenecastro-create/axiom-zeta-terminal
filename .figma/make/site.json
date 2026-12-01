@@ -1,0 +1,11 @@
+{
+  "title": "Axiom Zeta Trader Terminal",
+  "description": "Solana trading research terminal with live DexScreener market observations, Gemini-powered Triunity decision support, deterministic Euler Risk Governor, paper execution ledger, and opportunity alerts.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
